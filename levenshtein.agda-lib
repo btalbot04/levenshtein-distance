@@ -1,0 +1,4 @@
+name: levenshtein
+include: .
+depend: standard-library-2.3
+flags: --allow-unsolved-metas
